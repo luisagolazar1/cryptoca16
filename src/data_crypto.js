@@ -1,5 +1,5 @@
 module.exports = {
-  "timestamp": "2027-01-01T23:18:43.429Z",
+  "timestamp": "2027-01-02T05:07:19.189Z",
   "cryptos": {
     "BTCUSDT": {
       "symbol": "BTCUSDT",
